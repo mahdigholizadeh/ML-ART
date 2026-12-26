@@ -1,0 +1,16 @@
+English Alphabet ART1 Dataset - Integrity Report
+===============================================
+Grid: 13 rows x 11 columns = 143 cells
+Letters: A, B, C, D, E, J, K, Q, X
+Samples: 126 (14 datasets x 9 letters)
+Encoding: @ = -1, # = +1
+Vectorization: row-major (top-to-bottom, left-to-right)
+
+Split counts:
+  training: 9 datasets, 81 samples
+  test: 3 datasets, 27 samples
+  evaluation: 1 datasets, 9 samples
+  noisy: 1 datasets, 9 samples
+
+Validation: PASS
+All feature cells are -1 or +1; all samples have 143 features; noisy samples differ by exactly 7 cells per character from EVAL_01.
